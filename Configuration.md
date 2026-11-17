@@ -29,7 +29,7 @@ $env:MEME_HOME = "C:\meme-data"
 $MEME_HOME
 ├── config.toml
 ├── libraries
-│   └── libjj_emoji.so        # 本仓库产物
+│   └── libjj_emoji.so         # 本仓库产物
 ├── resources
 │   ├── fonts
 │   └── images
